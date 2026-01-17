@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>TARZKONG Limited | Vegetable Farming & Agribusiness in Ghana</title>
+  <meta name="description" content="TARZKONG Limited is a leading agricultural company in Ghana specializing in vegetable farming, bulk supply, and sustainable agribusiness." />
+  <meta name="keywords" content="Ghana agriculture, vegetable farming Ghana, agribusiness Ghana, tomatoes, pepper, garden eggs, TARZKONG" />
+
+  <style>
+    body { margin:0; font-family:Arial, Helvetica, sans-serif; background:#f7faf7; color:#1f3d2b; }
+    header { background:#1f5f3b; color:white; padding:20px; }
+    .header-content { max-width:1100px; margin:auto; display:flex; align-items:center; gap:15px; flex-wrap:wrap; }
+    .header-content img { height:60px; }
+    nav { background:#174a2e; text-align:center; padding:10px; }
+    nav a { color:white; margin:5px 12px; text-decoration:none; font-weight:bold; }
+    section { padding:50px 20px; max-width:1100px; margin:auto; }
+    h2 { text-align:center; color:#1f5f3b; margin-bottom:30px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+    .card { background:white; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.08); }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px; }
+    .gallery img { width:100%; border-radius:10px; }
+    footer { background:#1f5f3b; color:white; padding:40px 20px; }
+    footer h3 { color:#c9a227; }
+    .whatsapp { position:fixed; bottom:20px; right:20px; background:#25d366; color:white; padding:15px 18px; border-radius:50%; font-size:22px; text-decoration:none; box-shadow:0 4px 10px rgba(0,0,0,0.3); }
+    input, textarea { width:100%; padding:10px; margin:8px 0; border-radius:5px; border:1px solid #ccc; }
+    button { background:#1f5f3b; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer; }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-content">
+    <img src="logo.png" alt="TARZKONG Logo">
+    <div>
+      <h1>TARZKONG Limited</h1>
+      <p>Growing Prosperity, Nurturing the Future</p>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#products">Products</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>TARZKONG Limited is a Ghanaian agricultural company established in 2016 and based in Tutu Akuapim, Eastern Region. We specialize in sustainable vegetable farming and agribusiness supply.</p>
+</section>
+
+<section id="products">
+  <h2>Our Vegetables</h2>
+  <div class="cards">
+    <div class="card">Tomatoes</div>
+    <div class="card">Pepper</div>
+    <div class="card">Garden Eggs</div>
+    <div class="card">Leafy Vegetables</div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Photo Gallery</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce" alt="Tomatoes">
+    <img src="https://images.unsplash.com/photo-1582515073490-dc0c1c66d7f5" alt="Pepper">
+    <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2" alt="Vegetables">
+    <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443" alt="Farm Produce">
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form action="https://formspree.io/f/xnqekypr" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<section>
+  <h2>Our Location</h2>
+  <iframe src="https://www.google.com/maps?q=Tutu%20Akuapim%20Ghana&output=embed" width="100%" height="300" style="border:0;"></iframe>
+</section>
+
+<footer>
+  <h3>Get in Touch</h3>
+  <p>📞 +233 24 441 9980</p>
+  <p>✉️ tarzkongfarms@gmail.com</p>
+  <p>📍 P. O. Box CO 845, Tema, Ghana</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/233244419980" target="_blank">💬</a>
+
+</body>
+</html>
